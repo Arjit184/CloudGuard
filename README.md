@@ -5,7 +5,7 @@ CloudGuard is a serverless AWS cost monitoring and reporting system that provide
 The project combines threshold-based billing alerts with automated service-wise cost analysis to help detect unexpected cloud expenditure.
 
 ## Architecture
-
+![CloudGuard Architecture](docs/architecture.png)
 CloudGuard uses two independent pipelines.
 
 ### Weekly Cost Analysis
